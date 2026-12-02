@@ -1,9 +1,3 @@
-<?php
-
-$lista = new chamadoController();
-
-
-?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -14,7 +8,7 @@ $lista = new chamadoController();
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body>
+<body class="p-20">
 
 <div class="max-w-5xl mx-auto">
     <div class="flex justify-between items-center">
@@ -67,6 +61,7 @@ $lista = new chamadoController();
             ?>
         </tbody>
     </table>
+
 
 </body>
 </html>

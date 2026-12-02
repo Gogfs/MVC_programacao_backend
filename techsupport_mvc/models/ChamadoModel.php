@@ -22,7 +22,7 @@ class ChamadoModel{
         $sql = "INSERT INTO chamados(titulo, descricao, prioridade)
         VALUES (:titulo, :descricao, :prioridade)";
 
-        $stmt = $this->spdo->prepare($sql);
+        $stmt = $this->pdo->prepare($sql);
 
         return $stmt->execute([
         'titulo' => $titulo,

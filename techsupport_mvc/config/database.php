@@ -3,7 +3,7 @@
 class Database{
     public static function conectar(){
         try {
-            $pdo = new PDO("mysql:host=localhost;dbname=db_techsupport;charset=utf8mb4","root","");
+            $pdo = new PDO("mysql:host=localhost;dbname=db_techsupport;port=3307;charset=utf8mb4","root","");
 
             $pdo->setAttribute(
                 PDO::ATTR_ERRMODE,

@@ -8,12 +8,12 @@ class ChamadoController{
     }
 
     public function index(){
-        $chamados = $this->chamado->listarTodos();
-        include 'views/chamados/listar.php';
+        $chamados = $this->chamadoModel->listarTodos();
+        include __DIR__ . '/../views/listar.php';
     }
 
     public function novo(){
-        include 'views/chamados/novo.php';
+        include __DIR__ . '/../views/novo.php';
     }
 
     public function salvar(){
